@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "4fad46606c116f17",
+    "type": "split",
+    "children": [
+      {
+        "id": "c429937001286849",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fd6bffa08038119b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "音视频/Android/01 Android NDK 与.so库适配.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01 Android NDK 与.so库适配"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fce6c29ec53f08ff",
+    "type": "split",
+    "children": [
+      {
+        "id": "3c847b6c2be78e39",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "32f27384012a1d02",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "03780451b0bf38c0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": true,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "85b609c2b50aa20d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 266.5046920776367
+  },
+  "right": {
+    "id": "82660fcb2dc3032d",
+    "type": "split",
+    "children": [
+      {
+        "id": "d74788646c0b6b59",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ed1736c28f35120f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "C C++/01 C++11 智能指针.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "01 C++11 智能指针 的反向链接列表"
+            }
+          },
+          {
+            "id": "47afe50796d7f9f8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "音视频/FFmpeg/07-10-2 音频重采样封装.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "07-10-2 音频重采样封装 的出链列表"
+            }
+          },
+          {
+            "id": "371b2729f21b06b4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "884826cae7b1b1e1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "音视频/FFmpeg/07-10-2 音频重采样封装.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "07-10-2 音频重采样封装 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "32f27384012a1d02",
+  "lastOpenFiles": [
+    "id_rsa_alittlesir",
+    "id_rsa_alittlesir.pub",
+    "音视频/FFmpeg/09-02 FFmpeg Filter补充内容.md",
+    "音视频/FFmpeg/07-05 FLV解复用.md",
+    "音视频/FFmpeg/06-2 FFmpeg内存模型.md",
+    "音视频/FFmpeg/05-1 图像基础概念.md",
+    "音视频/Android/01 Android NDK 与.so库适配.md",
+    "面试/虎牙客户端一面.md",
+    "音视频 1/WebRTC/QoS/07-4 详解低延时高音质：声音的美化与空间音效篇.md",
+    "音视频 1/WebRTC/QoS/07-3 详解低延时高音质：丢包、抖动与 last mile 优化那些事儿.md",
+    "音视频 1/WebRTC/QoS/07-2 详解低延时高音质：回声消除与降噪篇.md",
+    "音视频 1/WebRTC/QoS/07-1 声网1-详解低延时高音质：编解码篇.md",
+    "音视频 1/WebRTC/QoS/06-3 WebRTC-BWE.md",
+    "音视频 1/WebRTC/QoS/06-2 WebRTC-Pacer.md",
+    "音视频 1/WebRTC/QoS/06-1 WebRTC-NACK.md",
+    "音视频 1/WebRTC/QoS/05-3 WebRTC 音视频延时、同步分析以及超低延时优化.md",
+    "音视频 1/WebRTC/QoS/05-2 火山引擎实时、低延时拥塞控制算法的优化实践.md",
+    "音视频 1/WebRTC/QoS/05-1 WebRTC GCC 拥塞控制算法.md",
+    "音视频 1/WebRTC/QoS/04-1 VP8 与 VP9 技术详解及与 H.264 H.265 的对比.md",
+    "音视频 1/WebRTC/QoS/03-1 Opus 编码格式介绍.md",
+    "音视频 1/WebRTC/QoS/02-3 WebRTC P2P、SFU 和 MCU 架构.md",
+    "音视频 1/WebRTC/QoS/02-2 WebRTC-NetEQ 分析.md",
+    "音视频 1/WebRTC/QoS/02-1 WebRTC-jitterbuffer延时分析.md",
+    "音视频 1/WebRTC/QoS/01-1 WebRTC QoS  概述.md",
+    "音视频 1/WebRTC/Web/WebRTC备忘录.md",
+    "音视频 1/WebRTC/Web/06-1 WebRTC 服务器技术选型分析.md",
+    "音视频 1/WebRTC/Web/05-4 WebRTC 一对一通话-部署到公网.md",
+    "音视频 1/WebRTC/Web",
+    "音视频 1/WebRTC/QoS",
+    "音视频 1/WebRTC/C++",
+    "音视频 1/录屏推流",
+    "音视频 1/WebRTC",
+    "音视频 1/SDL",
+    "音视频 1/RTSP",
+    "音视频 1/RTMP",
+    "音视频 1/HLS",
+    "Pasted image 20251107005218.png",
+    "v2-77fc269b6d0d6a6a9d2b67767adacf6b_1440w.png",
+    "v2-6fdc9724603a17f0b1a0138bdfac6f09_1440w.png",
+    "v2-7a51b49d2be601d451ff2aca1b0f5847_1440w.png",
+    "v2-2956845cf5e52d19549d1bf00a3112cb_1440w.png",
+    "v2-7d0a62cd562fb418c785eb34b5f01892_1440w.png",
+    "v2-4225a55cd0d7768edd5d864f65cb0070_1440w.png",
+    "v2-1be42ea959536be4018cee61b22c1e93_1440w.png",
+    "v2-3eebac271e8a1737dbe939b0b8c10e9b_1440w 1.png",
+    "v2-3eebac271e8a1737dbe939b0b8c10e9b_1440w.png",
+    "未命名.canvas"
+  ]
+}

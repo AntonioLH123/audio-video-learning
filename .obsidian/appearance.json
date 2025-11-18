@@ -1,0 +1,11 @@
+{
+  "theme": "obsidian",
+  "accentColor": "",
+  "enabledCssSnippets": [
+    "theme"
+  ],
+  "baseFontSize": 12,
+  "nativeMenus": false,
+  "baseFontSizeAction": true,
+  "cssTheme": ""
+}

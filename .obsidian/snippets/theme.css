@@ -1,0 +1,5 @@
+.markdown-preview-view .mermaid {
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    white-space: nowrap !important;
+}
